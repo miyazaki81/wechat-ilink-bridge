@@ -1,0 +1,5 @@
+name: "muse-wechat-ilink-skill"
+title: "Connect Muse to WeChat with iLink"
+description: "Connect Muse to personal WeChat through Tencent iLink and the ClawBot plugin, with QR login and a background bridge, so the user can chat with Muse in WeChat."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,17 @@
+[Unit]
+Description=WeChat iLink listener for Muse
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/wechat-ilink-bridge
+EnvironmentFile=/path/to/wechat-ilink-bridge/proxy.env
+ExecStart=/usr/bin/python3 /path/to/wechat-ilink-bridge/bridge.py listen
+StandardOutput=append:/path/to/wechat-ilink-bridge/listener.log
+StandardError=append:/path/to/wechat-ilink-bridge/listener.log
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

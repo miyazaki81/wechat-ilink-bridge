@@ -1,0 +1,10 @@
+auth.json
+proxy.env
+inbox/
+*.log
+cursor.txt
+qr.json
+qr.png
+login_status.json
+__pycache__/
+.venv/
